@@ -1,0 +1,128 @@
+{
+  "baseUrl": "http://127.0.0.1:4173",
+  "channel": "msedge",
+  "screenshots": {
+    "desktopChoice": "D:\\react\\project massage\\qa\\screenshots\\01-choice-desktop.png",
+    "desktopRegister": "D:\\react\\project massage\\qa\\screenshots\\02-register-desktop.png",
+    "desktopChat": "D:\\react\\project massage\\qa\\screenshots\\03-chat-desktop.png",
+    "desktopModal": "D:\\react\\project massage\\qa\\screenshots\\04-change-password-desktop.png",
+    "mobileChoice": "D:\\react\\project massage\\qa\\screenshots\\05-choice-mobile.png",
+    "mobileRegister": "D:\\react\\project massage\\qa\\screenshots\\06-register-mobile.png",
+    "mobileChat": "D:\\react\\project massage\\qa\\screenshots\\07-chat-mobile.png",
+    "mobileModal": "D:\\react\\project massage\\qa\\screenshots\\08-change-password-mobile.png"
+  },
+  "states": [
+    {
+      "name": "desktop-choice",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 900
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": null
+      }
+    },
+    {
+      "name": "desktop-register",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 900
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": null
+      }
+    },
+    {
+      "name": "desktop-chat",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 900
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": {
+          "scrollHeight": 2348,
+          "clientHeight": 685,
+          "isScrollable": true
+        }
+      }
+    },
+    {
+      "name": "desktop-change-password",
+      "metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 900
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": {
+          "scrollHeight": 2348,
+          "clientHeight": 685,
+          "isScrollable": true
+        }
+      }
+    },
+    {
+      "name": "mobile-choice",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": null
+      }
+    },
+    {
+      "name": "mobile-register",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": null
+      }
+    },
+    {
+      "name": "mobile-chat",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": {
+          "scrollHeight": 1337,
+          "clientHeight": 321,
+          "isScrollable": true
+        }
+      }
+    },
+    {
+      "name": "mobile-change-password",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "horizontalOverflow": false,
+        "verticalOverflow": false,
+        "conversationScrollable": {
+          "scrollHeight": 1538,
+          "clientHeight": 321,
+          "isScrollable": true
+        }
+      }
+    }
+  ]
+}

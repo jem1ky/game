@@ -1,0 +1,91 @@
+﻿:root {
+  --bg-0: #06141d;
+  --bg-1: #0b1f2b;
+  --bg-2: #17384a;
+  --surface: rgba(7, 19, 29, 0.66);
+  --surface-strong: rgba(6, 16, 24, 0.84);
+  --stroke: rgba(174, 224, 255, 0.18);
+  --text-primary: #eaf4ff;
+  --text-muted: #a8bfce;
+  --accent: #ff7a18;
+  --accent-soft: rgba(255, 122, 24, 0.2);
+  --accent-alt: #36d6b5;
+
+  font-family: 'Manrope', 'Nunito Sans', 'Trebuchet MS', sans-serif;
+  line-height: 1.45;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 15% 20%, #1f5166 0%, transparent 36%),
+    radial-gradient(circle at 85% 0%, #3f2a18 0%, transparent 32%),
+    linear-gradient(140deg, var(--bg-0) 10%, var(--bg-1) 48%, var(--bg-2));
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.35;
+  pointer-events: none;
+  animation: pulseFloat 12s ease-in-out infinite;
+}
+
+body::before {
+  left: -120px;
+  top: -100px;
+  background: #34d0ae;
+}
+
+body::after {
+  right: -120px;
+  bottom: -120px;
+  background: #ff8c42;
+  animation-delay: -6s;
+}
+
+#root {
+  min-height: 100vh;
+  padding: clamp(12px, 2vw, 24px);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@keyframes pulseFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(16px);
+  }
+}
+
